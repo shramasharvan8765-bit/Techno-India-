@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TECHNO INDIA</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f5f8ff;
+            font-family: Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 50px 25px;
+            width: 90%;
+            max-width: 850px;
+            border-radius: 20px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+        }
+
+        .logo {
+            width: 230px;
+            height: 210px;
+            margin: auto;
+            position: relative;
+        }
+
+        .logo svg {
+            width: 100%;
+            height: 100%;
+        }
+
+        h1 {
+            font-size: clamp(32px, 7vw, 65px);
+            font-weight: 900;
+            margin-top: 20px;
+            letter-spacing: 2px;
+        }
+
+        .techno {
+            color: #003b91;
+        }
+
+        .india {
+            color: #ff7900;
+        }
+
+        .tagline {
+            margin-top: 18px;
+            font-size: 15px;
+            letter-spacing: 3px;
+            color: #002b70;
+        }
+
+        .tagline span {
+            color: #ff7900;
+        }
+
+        .description {
+            margin-top: 25px;
+            color: #555;
+            font-size: 15px;
+        }
+
+        .line {
+            width: 90px;
+            height: 4px;
+            background: #ff7900;
+            margin: 20px auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="logo">
+
+            <svg viewBox="0 0 300 260"
+                 xmlns="http://www.w3.org/2000/svg">
+
+                <!-- T Symbol -->
+                <path d="M55 35 H245 L220 75 H170
+                         L140 220 H90 L120 75 H30 Z"
+                      fill="#0645a5"/>
+
+                <!-- Orange Digital Curve -->
+                <path d="M25 205 Q150 190 260 35"
+                      fill="none"
+                      stroke="#ff7900"
+                      stroke-width="9"
+                      stroke-linecap="round"/>
+
+                <!-- Circuit Lines -->
+                <g stroke="#ff7900"
+                   stroke-width="4"
+                   fill="none">
+                    <path d="M15 95 H80 L95 110"/>
+                    <path d="M15 125 H70 L85 140"/>
+                    <path d="M15 155 H60"/>
+                    <circle cx="15" cy="95" r="5"/>
+                    <circle cx="15" cy="125" r="5"/>
+                    <circle cx="15" cy="155" r="5"/>
+                </g>
+
+            </svg>
+
+        </div>
+
+        <h1>
+            <span class="techno">TECHNO</span>
+            <span class="india">INDIA</span>
+        </h1>
+
+        <div class="line"></div>
+
+        <p class="tagline">
+            INNOVATION <span>•</span>
+            TECHNOLOGY <span>•</span>
+            PROGRESS
+        </p>
+
+        <p class="description">
+            Welcome to TECHNO INDIA
+        </p>
+
+    </div>
+
+</body>
+</html>
